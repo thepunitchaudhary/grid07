@@ -85,7 +85,7 @@ grid07/
 ├── phase3_combat_engine.py   # RAG thread context + prompt injection defense
 ├── main.py                   # Runs all phases + saves execution_logs.txt
 ├── requirements.txt
-├── .env.example
+├── .env
 └── README.md
 ```
 
